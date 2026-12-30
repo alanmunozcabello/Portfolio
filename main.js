@@ -127,7 +127,7 @@ const PROJECTS = [
     },
     role: { es: 'Arquitectura, UI & Full-Stack', en: 'Architecture, UI & Full-Stack' },
     tags: ['Web + Móvil', 'HTML5', 'CSS3', 'JavaScript', 'PDF Export'],
-    images: [],
+    images: ['bitacora_dashboard.png', 'bitacora_cliente.png', 'bitacora_login.png'],
     arch: {
       es: 'Plataforma web y móvil orientada a terreno, con estructura de ficha técnica por productor, predio y cuartel, registro de observaciones y generación directa de reportes PDF.',
       en: 'Field-ready web and mobile platform structured around producer, estate, and plot records, visit observations, and direct PDF report generation.'
@@ -162,7 +162,7 @@ const PROJECTS = [
     },
     role: { es: 'Full-Stack / Backend Lead', en: 'Full-Stack / Backend Lead' },
     tags: ['FastAPI', 'SQLAlchemy', 'PostgreSQL', 'Supabase', 'Cloud Run', 'Cloudflare Pages'],
-    images: [],
+    images: ['viaagro_0.png', 'viaagro_1.jpeg', 'viaagro_2.jpeg', 'viaagro_3.jpeg'],
     arch: {
       es: 'API REST stateless containerizada en Google Cloud Run conectada a Supabase PostgreSQL mediante SQLAlchemy, con frontend en Cloudflare Pages. Faltó integrar facturación electrónica SII y pasarela de pagos.',
       en: 'Stateless REST API containerized on Google Cloud Run connected to Supabase PostgreSQL via SQLAlchemy, with Cloudflare Pages frontend. SII electronic invoicing and payment portal were not integrated.'
@@ -275,7 +275,7 @@ const PROJECTS = [
     },
     role: { es: 'Creador & Systems Dev', en: 'Creator & Systems Dev' },
     tags: ['Go', 'SQLite', 'ffprobe', 'Raspberry Pi 3B', 'Linux'],
-    images: [],
+    images: ['project_homereel_marketing.png', 'project_homereel_biblioteca.png', 'project_homereel_tvvivo.png', 'project_homereel_consola.png'],
     arch: {
       es: 'Binario único en Go con SQLite embebido (modernc.org/sqlite sin CGO) e inspección de metadatos multimedia mediante ffprobe.',
       en: 'Single Go binary with embedded pure-Go SQLite (modernc.org/sqlite) and media metadata inspection via ffprobe.'
